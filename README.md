@@ -1,103 +1,108 @@
-# Hi 👋, I'm Kailash
+# Hi 👋, I'm Kailash Sonar
 
-## 🚀 MERN Stack Developer
+## 💻 Software Developer | MERN Stack
 
-💻 **Tech Stack**
+I build full-stack web applications using JavaScript, React, Node.js and Express. I have professional internship experience working with React and Next.js applications, along with experience building independent MERN stack projects.
+
+---
+
+## 🧑‍💻 Professional Experience
+
+### Software Developer Intern | Techlusion
+**October 2026 – December 2026**
+
+**Technologies:** Next.js, React, JavaScript, TypeScript, Redux
+
+- Maintained and updated white-label storefronts and clinical intake applications for US healthcare brands.
+- Modified dynamic clinical questionnaires with conditional questions and form navigation using React, Next.js, TypeScript and Redux.
+- Updated product listings, category pages and website content for different healthcare brands.
+- Tested storefront and checkout flows across different products and categories.
+
+---
+
+## 🛠️ Technical Skills
 
 **Languages:** JavaScript (ES6+), TypeScript
 
-**Frontend:** React.js, Vite, Tailwind CSS
+**Frontend:** React.js, Next.js, React Router, Vite, Tailwind CSS, TanStack Query, Redux Toolkit
 
 **Backend:** Node.js, Express.js
 
-**Database:** MongoDB, Mongoose
+**Database:** MongoDB, Mongoose, PostgreSQL
 
-**Authentication:** JWT, Role-Based Authorization
+**Authentication & Validation:** JWT, Role-Based Authorization, Zod
 
-**Other:** REST APIs, Zod, Cloudinary, Git, GitHub
+**Tools:** Git, GitHub, Postman, VS Code
 
 ---
 
 ## 🔥 What I Do
 
-* Build scalable full-stack web applications
-* Develop secure REST APIs using Node.js & Express.js
-* Implement JWT Authentication & Role-Based Authorization
-* Design MongoDB databases with Mongoose
-* Build responsive user interfaces using React & Tailwind CSS
+- Build full-stack web applications using the MERN stack.
+- Develop REST APIs using Node.js and Express.js.
+- Implement JWT authentication and role-based authorization.
+- Design and work with MongoDB databases using Mongoose.
+- Build responsive user interfaces using React and Next.js.
+- Work with application state management and API integration.
 
 ---
 
-# 📌 Projects
+## 📌 Featured Projects
 
-## 🏥 Doctor Appointment Booking System
+### 🏥 Doctor Appointment Booking System
 
-A full-stack MERN application for managing doctor appointments with dedicated portals for Patients, Doctors, and Administrators.
+A full-stack MERN application that allows patients to book appointments, doctors to manage schedules, and administrators to manage the platform.
 
 **Key Features**
 
-* JWT Authentication & Role-Based Authorization
-* Patient, Doctor, and Admin Dashboards
-* Doctor Availability & Schedule Management
-* Appointment Booking & Cancellation
-* Profile Image Upload with Cloudinary
-* Request Validation using Zod
-* RESTful API Architecture
+- Patient, Doctor and Admin dashboards.
+- JWT Authentication and Role-Based Authorization.
+- Doctor availability and schedule management.
+- Appointment booking and cancellation.
+- Dynamic slot generation and booking conflict detection.
+- Request validation using Zod.
+- Profile image uploads using Multer and Cloudinary.
 
-**Tech Stack**
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Mongoose, JWT, Tailwind CSS, Zod, Cloudinary.
 
-React • Node.js • Express.js • MongoDB • Mongoose • JWT • Tailwind CSS • Zod • Cloudinary
-
----
-
-## 🛒 E-commerce Backend API (MERN)
-
-* JWT Authentication & Role-Based Access
-* Cart & Order Management using MongoDB Transactions
-* Product Reviews & Admin Dashboard Analytics
-* Image Upload with Cloudinary
-* Request Validation using Zod
+[View Repository](https://github.com/kailashsonar/doctor-appointment-booking-system)
 
 ---
 
-## 🎮 Tic-Tac-Toe Game
+### 🛒 E-Commerce Application
 
-* Player vs Player & Computer Mode
-* Win/Draw Detection
-* Restart Game Feature
+A full-stack MERN e-commerce application with customer and admin functionality.
 
----
+**Key Features**
 
-## 🎮 Simon Game
+- JWT Authentication, email OTP verification and Role-Based Authorization.
+- Product, cart, order and review management.
+- MongoDB transactions for maintaining stock consistency during concurrent orders.
+- Admin management for users, products and orders.
+- Search, filtering and pagination.
 
-* Memory-based game with increasing difficulty
-* Built using Vanilla JavaScript
-
----
-
-# 🌐 Live Projects
-
-🎮 Tic-Tac-Toe
-https://xo-battlegrid.netlify.app
-
-🎮 Simon Game
-https://mindtapper.netlify.app
+**Tech Stack:** React, React Router, TanStack Query, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Zod.
 
 ---
 
-# 📂 Portfolio & GitHub
+## 🎮 Other Projects
 
-🌐 Portfolio
-https://kailash-developer-portfolio.netlify.app/
-
-💻 GitHub
-https://github.com/kailashsonar
+- [Tic-Tac-Toe Game](https://xo-battlegrid.netlify.app) – Player vs Player and Computer Mode.
+- [Simon Game](https://mindtapper.netlify.app) – Memory-based game built using JavaScript.
 
 ---
 
-## 📫 Connect with me:
-- LinkedIn: https://www.linkedin.com/in/kailash-sonar-709956311/
+## 🌐 Portfolio & GitHub
+
+- **Portfolio:** [kailash-developer-portfolio.netlify.app](https://kailash-developer-portfolio.netlify.app/)
+- **GitHub:** [github.com/kailashsonar](https://github.com/kailashsonar)
 
 ---
 
-⭐ Always learning and building projects with the MERN Stack to improve my backend and full-stack development skills.
+## 📫 Connect With Me
+
+- **LinkedIn:** [linkedin.com/in/kailash-sonar-709956311](https://www.linkedin.com/in/kailash-sonar-709956311/)
+
+---
+
+⭐ Always learning, building projects and improving my software development skills.
