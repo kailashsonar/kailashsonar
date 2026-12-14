@@ -1,6 +1,6 @@
 # Hi 👋, I'm Kailash Sonar
 
-## 💻 Software Developer | MERN Stack
+## 💻 Software Developer
 
 I build full-stack web applications using JavaScript, React, Node.js and Express. I have professional internship experience working with React and Next.js applications, along with experience building independent MERN stack projects.
 
@@ -9,9 +9,10 @@ I build full-stack web applications using JavaScript, React, Node.js and Express
 ## 🧑‍💻 Professional Experience
 
 ### Software Developer Intern | Techlusion
+
 **October 2026 – December 2026**
 
-**Technologies:** Next.js, React, JavaScript, TypeScript, Redux
+**Technologies:** Next.js, React, JavaScript, TypeScript, Redux.
 
 - Maintained and updated white-label storefronts and clinical intake applications for US healthcare brands.
 - Modified dynamic clinical questionnaires with conditional questions and form navigation using React, Next.js, TypeScript and Redux.
@@ -82,6 +83,8 @@ A full-stack MERN e-commerce application with customer and admin functionality.
 - Search, filtering and pagination.
 
 **Tech Stack:** React, React Router, TanStack Query, Tailwind CSS, Node.js, Express.js, MongoDB, Mongoose, JWT, Zod.
+
+[View Backend Repository](https://github.com/kailashsonar/ecommerce-backend)
 
 ---
 
